@@ -1,6 +1,7 @@
 {
     "name": "mailboxvalidator/emailvalidator",
     "type": "phpbb-extension",
+    "version": "1.2.0",
     "description": "Help PHPBB admin to block invalid email from the forum.",
     "homepage": "https://mailboxvalidator.com",
     "time": "2023-12-12",

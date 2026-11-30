@@ -22,5 +22,8 @@ services:
         class: mailboxvalidator\emailvalidator\event\main_listener
         arguments:
             - '@config'
+            - '@log'
+            - '@cache.driver'
+            - '@user'
         tags:
             - { name: event.listener }

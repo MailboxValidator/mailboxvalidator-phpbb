@@ -38,5 +38,7 @@ $lang = array_merge($lang, array(
 	'ACP_EMAILVALIDATOR_TITLE'	=> 'MailboxValidator Email Validator',
 	'ACP_EMAILVALIDATOR'			=> 'MailboxValidator Email Validator Settings',
 
+	'ACP_EMAILVALIDATOR_SETTING_SAVED'	=> 'Settings have been saved successfully.',
+
 	'LOG_ACP_EMAILVALIDATOR_SETTINGS'		=> '<strong>MailboxValidator Email Validator settings updated</strong>',
 ));

@@ -16,7 +16,7 @@
 		<dl>
 			<dt><label for="mailboxvalidator_emailvalidator_apikey">{{ lang('ACP_MBV_SETTINGS_APIKEY_LABEL') }}</label><br /><span>{{ lang('ACP_MBV_SETTINGS_APIKEY_DESC') }}<a target="_blank" href="https://www.mailboxvalidator.com/pay/9">MailboxValidator</a></span></dt>
 			<dd>
-				<input type="text" size="40" maxlength="60" name="mailboxvalidator_emailvalidator_apikey" value="{MAILBOXVALIDATOR_EMAILVALIDATOR_APIKEY}"/>
+				<input type="text" id="mailboxvalidator_emailvalidator_apikey" size="40" maxlength="60" name="mailboxvalidator_emailvalidator_apikey" value="{{ MAILBOXVALIDATOR_EMAILVALIDATOR_APIKEY }}"/>
 			</dd>
 		</dl>
 		<dl>
@@ -25,12 +25,12 @@
 				<label><input type="radio" class="radio" name="mailboxvalidator_emailvalidator_valid_email_on_off" value="0" {% if not MAILBOXVALIDATOR_EMAILVALIDATOR_VALID_EMAIL_ON_OFF %}checked="checked" {% endif %}/> OFF</label></dd>
 		</dl>
 		<dl>
-			<dt><label for="mailboxvalidator_emailvalidator_valid_email_on_off">{{ lang('ACP_MBV_DISPOSABLE_EMAIL') }}</label></dt>
+			<dt><label for="mailboxvalidator_emailvalidator_disposable_on_off">{{ lang('ACP_MBV_DISPOSABLE_EMAIL') }}</label></dt>
 			<dd><label><input type="radio" class="radio" name="mailboxvalidator_emailvalidator_disposable_on_off" value="1" {% if MAILBOXVALIDATOR_EMAILVALIDATOR_DISPOSABLE_ON_OFF %}checked="checked" {% endif %}/> ON </label>
 				<label><input type="radio" class="radio" name="mailboxvalidator_emailvalidator_disposable_on_off" value="0" {% if not MAILBOXVALIDATOR_EMAILVALIDATOR_DISPOSABLE_ON_OFF %}checked="checked" {% endif %}/> OFF</label></dd>
 		</dl>
 		<dl>
-			<dt><label for="mailboxvalidator_emailvalidator_valid_email_on_off">{{ lang('ACP_MBV_FREE_EMAIL') }}</label></dt>
+			<dt><label for="mailboxvalidator_emailvalidator_free_on_off">{{ lang('ACP_MBV_FREE_EMAIL') }}</label></dt>
 			<dd><label><input type="radio" class="radio" name="mailboxvalidator_emailvalidator_free_on_off" value="1" {% if MAILBOXVALIDATOR_EMAILVALIDATOR_FREE_ON_OFF %}checked="checked" {% endif %}/> ON </label>
 				<label><input type="radio" class="radio" name="mailboxvalidator_emailvalidator_free_on_off" value="0" {% if not MAILBOXVALIDATOR_EMAILVALIDATOR_FREE_ON_OFF %}checked="checked" {% endif %}/> OFF</label></dd>
 		</dl>
